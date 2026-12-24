@@ -2,7 +2,7 @@
 
 Publica no Instagram da Foco Ener os itens de `queue.json` na data marcada, pelo GitHub Actions. Mesmo código do robô da Focomob, em repositório separado.
 
-**Situação em 24/12/2026:** repositório criado. Falta conectar a conta (segredos abaixo). Nada publica até isso ser feito.
+**Situação em 24/12/2026:** repositório criado e conta @focoener conectada. Nada publica sem `"approved": true`. Para conferir a conexão sem publicar: workflow "Verificar conexão com o Instagram".
 
 ## Regra de aprovação
 Um item só sai com `"approved": true`. Esse campo só muda depois do OK do José naquele vídeo, com capa e legenda.
