@@ -7,5 +7,23 @@
     "cover": "media/capa-ep01-v2.jpg",
     "approved": true,
     "caption": "A partir de janeiro, a parcela do Fio B cobrada sobre a energia compensada passa de 60% para 75%.\n\nNão é 75% da sua conta. É 75% de uma parte da tarifa, e só sobre a energia que você injeta e depois busca de volta.\n\nQuem protocolou o pedido de conexão até 07/01/2023, em regra, segue fora dessa cobrança até 2045. Há exceções, como a parcela de aumento de potência. Usinas acima de 500 kW em alguns modelos remotos têm regra própria.\n\nO seu sistema é de antes ou de depois de 2023? Conte nos comentários.\n\nFonte: Lei 14.300/2022, arts. 26 e 27.\n\n#energiasolar #fiob #geracaodistribuida #setoreletrico #ceara"
+  },
+  {
+    "id": "ep02-ampliou-sem-avisar",
+    "date": "2027-01-05T18:00:00-03:00",
+    "type": "reel",
+    "media": "media/ep02-ampliou-sem-avisar.mp4",
+    "cover": "media/capa-ep02.jpg",
+    "approved": true,
+    "caption": "Sua empresa aumentou a usina solar e não avisou a distribuidora? O prazo para resolver vai até 30/06/2027.\n\nSão três passos:\n1. Reconhecer formalmente a ampliação.\n2. Pedir a regularização.\n3. Quitar a diferença apurada no faturamento.\n\nQuem está na regra antiga e cumpre os três no prazo mantém essa regra na parte aprovada. A parte ampliada entra na regra nova. Depois do prazo, a regra antiga se perde, e regularizar não a traz de volta.\n\nDois pontos que pouca gente notou: aumentar só os módulos também conta como ampliação, e a distribuidora deve notificar o conselho profissional quando constatar o caso.\n\nComece comparando o projeto aprovado com o que está instalado.\n\nFonte: REN ANEEL 1.191/2026.\n\n#energiasolar #geracaodistribuida #aneel #engenhariaeletrica #ceara"
+  },
+  {
+    "id": "ep03-bess-na-industria",
+    "date": "2027-01-07T18:00:00-03:00",
+    "type": "reel",
+    "media": "media/ep03-bess-na-industria.mp4",
+    "cover": "media/capa-ep03.jpg",
+    "approved": true,
+    "caption": "BESS é um sistema de armazenamento de energia em baterias. Funciona como a despensa de uma cozinha industrial: guarda antes para usar na hora certa.\n\nNuma empresa em média tensão, ele pode:\n• reduzir o consumo no horário de ponta\n• segurar picos de demanda\n• manter a carga essencial numa queda, quando projetado para isso\n\nVale para toda empresa? Não. Depende da tarifa, da curva de carga e do tamanho do sistema. O projeto começa pela conta de energia.\n\nQual desses três usos faria diferença na sua operação?\n\n#bess #armazenamentodeenergia #industria #engenhariaeletrica #ceara"
   }
 ]
