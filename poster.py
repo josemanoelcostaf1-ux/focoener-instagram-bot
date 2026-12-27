@@ -91,6 +91,8 @@ def build_container(item):
     t, cap = item["type"], item.get("caption", "")
     if t == "reel":
         extra = {"cover_url": url(item["cover"])} if item.get("cover") else {}  # capa validada (imagem em media/)
+        if item.get("ai_label"):  # rótulo "Informações de IA" (voz clonada); a Meta só aceita na criação do post
+            extra["is_ai_generated"] = "true"
         return call("POST", f"{IG_USER_ID}/media", media_type="REELS", video_url=url(item["media"]), caption=cap, share_to_feed="true", **extra)["id"]
     if t == "image":
         return call("POST", f"{IG_USER_ID}/media", image_url=url(item["media"]), caption=cap)["id"]
