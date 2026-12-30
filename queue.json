@@ -28,5 +28,15 @@
     "approved": true,
     "caption": "BESS é um sistema de armazenamento de energia em baterias. Funciona como a despensa de uma cozinha industrial: guarda antes para usar na hora certa.\n\nNuma empresa em média tensão, ele pode:\n• reduzir o consumo no horário de ponta\n• segurar picos de demanda\n• manter a carga essencial numa queda, quando projetado para isso\n\nVale para toda empresa? Não. Depende da tarifa, da curva de carga e do tamanho do sistema. O projeto começa pela conta de energia.\n\nQual desses três usos faria diferença na sua operação?\n\n#bess #armazenamentodeenergia #industria #engenhariaeletrica #ceara",
     "ai_label": true
+  },
+  {
+    "id": "ep05-inversor-define-porte",
+    "date": "2027-01-14T18:00:00-03:00",
+    "type": "reel",
+    "media": "media/ep05-inversor-define-porte.mp4",
+    "cover": "media/capa-ep05.jpg",
+    "approved": true,
+    "caption": "A forma de medir a potência de uma usina solar mudou.\n\nAntes, valia o menor valor entre a potência dos módulos e a dos inversores. Nos pedidos de conexão feitos a partir de 15/12/2026, vale a soma da potência dos inversores.\n\nExemplo: 75 kW em módulos e 80 kW em inversores.\n• Regra antiga: 75 kW, microgeração.\n• Regra nova: 80 kW, minigeração.\n\nO porte define o pedido de conexão. A minigeração exige, por exemplo, um acordo operativo com a distribuidora. Se a usina tem mais módulos do que inversores, o número continua o mesmo.\n\nVai investir em geração própria? Escolha o inversor antes de pedir a conexão e confira de que lado dos 75 kW a usina fica.\n\nO telhado é o mesmo. Quem decide o porte é o inversor.\n\nFontes: REN ANEEL 1.191/2026 e Lei 14.300/2022.\n\n#energiasolar #minigeracao #inversor #aneel #engenhariaeletrica",
+    "ai_label": true
   }
 ]
